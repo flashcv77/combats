@@ -1,0 +1,51 @@
+.arena {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.status {
+  display: flex;
+  justify-content: space-around;
+  font-size: 1.2em;
+  margin: 20px 0;
+}
+
+.selectors {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+}
+
+.selectors div {
+  text-align: left;
+}
+
+.selectors label {
+  display: block;
+  margin: 2px 0;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 1em;
+}
+
+.log {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.log ul {
+  list-style: none;
+  padding: 0;
+}
+
+.log li {
+  background: #eee;
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 4px;
+}
